@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>疏桐 · Vivian</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg: #fafaf8;
+            --text: #1c1c1e;
+            --muted: #6c6c70;
+            --accent: #8b6f47;
+            --line: #e5e5e0;
+        }
+
+        body {
+            font-family: -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.8;
+        }
+
+        /* Hero */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 80px 10%;
+            background:
+                linear-gradient(135deg, rgba(248, 243, 235, 0.78) 0%, rgba(224, 208, 185, 0.72) 100%),
+                url('https://images.unsplash.com/photo-1519120944692-1a8d8cfc107f?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+            position: relative;
+        }
+
+        .hero-label {
+            font-size: 12px;
+            letter-spacing: 0.25em;
+            color: var(--accent);
+            text-transform: uppercase;
+            margin-bottom: 28px;
+        }
+
+        .hero-name {
+            font-size: clamp(52px, 9vw, 96px);
+            font-weight: 300;
+            letter-spacing: -0.02em;
+            line-height: 1.05;
+            margin-bottom: 16px;
+        }
+
+        .hero-name-en {
+            font-size: clamp(18px, 2.5vw, 26px);
+            font-weight: 300;
+            color: var(--muted);
+            letter-spacing: 0.15em;
+            margin-bottom: 40px;
+        }
+
+        .hero-tagline {
+            font-size: clamp(15px, 1.8vw, 18px);
+            color: var(--muted);
+            max-width: 480px;
+            line-height: 2;
+        }
+
+        /* Section */
+        section {
+            padding: 100px 10%;
+            border-top: 1px solid var(--line);
+        }
+
+        .section-label {
+            font-size: 11px;
+            letter-spacing: 0.3em;
+            color: var(--accent);
+            text-transform: uppercase;
+            margin-bottom: 56px;
+        }
+
+        /* Timeline */
+        .timeline-item {
+            display: grid;
+            grid-template-columns: 120px 1fr;
+            gap: 48px;
+            padding: 36px 0;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .timeline-item:first-child {
+            padding-top: 0;
+        }
+
+        .timeline-item:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .timeline-period {
+            font-size: 12px;
+            color: var(--muted);
+            letter-spacing: 0.05em;
+            padding-top: 5px;
+        }
+
+        .timeline-content h3 {
+            font-size: 19px;
+            font-weight: 500;
+            margin-bottom: 10px;
+            letter-spacing: -0.01em;
+        }
+
+        .timeline-content p {
+            font-size: 14px;
+            color: var(--muted);
+            line-height: 1.9;
+        }
+
+        /* Dark quote */
+        .quote-section {
+            background: var(--text);
+            color: var(--bg);
+            padding: 120px 10%;
+            border-top: none;
+        }
+
+        .quote-section .section-label {
+            color: var(--accent);
+        }
+
+        blockquote {
+            font-size: clamp(22px, 3.5vw, 36px);
+            font-weight: 300;
+            line-height: 1.8;
+            max-width: 640px;
+        }
+
+        /* Values */
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 56px 48px;
+        }
+
+        .value-item h3 {
+            font-size: 16px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            letter-spacing: 0.02em;
+        }
+
+        .value-item p {
+            font-size: 13px;
+            color: var(--muted);
+            line-height: 1.9;
+        }
+
+        /* Footer */
+        footer {
+            padding: 48px 10%;
+            border-top: 1px solid var(--line);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--muted);
+            font-size: 12px;
+            letter-spacing: 0.05em;
+        }
+
+        @media (max-width: 600px) {
+            .timeline-item {
+                grid-template-columns: 1fr;
+                gap: 8px;
+            }
+            footer {
+                flex-direction: column;
+                gap: 8px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <div class="hero-label">Profile · 自我介绍</div>
+        <h1 class="hero-name">疏桐</h1>
+        <div class="hero-name-en">Vivian</div>
+        <p class="hero-tagline">
+            设计出身，技术转型，跨界深耕。<br>
+            从每一次蜕变中积累，<br>在每一段坚守中成长。
+        </p>
+    </div>
+
+    <section>
+        <div class="section-label">Journey · 职业历程</div>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-period">早期</div>
+                <div class="timeline-content">
+                    <h3>设计从业者</h3>
+                    <p>深耕设计领域，积累扎实的审美与创作基础，培养对细节与品质的高标准追求。</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-period">转型期</div>
+                <div class="timeline-content">
+                    <h3>自学前端开发</h3>
+                    <p>凭借强大的自驱力独立钻研技术，完成从设计到开发的跨界转型，积累多年技术实战经验。</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-period">成长期</div>
+                <div class="timeline-content">
+                    <h3>跨境领域运营</h3>
+                    <p>把握行业风口，结合长远职业规划果断转型跨境赛道，从运营基层做起，脚踏实地，逐步成长。</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-period">现在</div>
+                <div class="timeline-content">
+                    <h3>团队负责人</h3>
+                    <p>深耕业务期间稳居头部，树立团队标杆，带领团队踏实进取，聚力成长。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="quote-section">
+        <div class="section-label">Philosophy · 行事理念</div>
+        <blockquote>
+            沉心深耕，默默付出。<br>
+            做事全力以赴，行事用心尽责，<br>
+            不甘平庸，稳步精进。
+        </blockquote>
+    </div>
+
+    <section>
+        <div class="section-label">Leadership · 团队管理</div>
+        <div class="values-grid">
+            <div class="value-item">
+                <h3>实干为先</h3>
+                <p>坚持以行动带动团队，身先士卒，而非只靠话语驱动。</p>
+            </div>
+            <div class="value-item">
+                <h3>主动执行</h3>
+                <p>倡导主动思考、大胆尝试，不等待，不推诿，积极推进。</p>
+            </div>
+            <div class="value-item">
+                <h3>直面问题</h3>
+                <p>不惧试错，更看重直面问题、解决问题的决心与态度。</p>
+            </div>
+            <div class="value-item">
+                <h3>携手成长</h3>
+                <p>与团队同频共振，相互成就，聚力前行，共同进步。</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <span>疏桐 · Vivian</span>
+        <span>用心做每一件事</span>
+    </footer>
+
+</body>
+</html>
